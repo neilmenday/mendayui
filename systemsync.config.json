@@ -1,0 +1,23 @@
+{
+  "extension": {
+    "name": "MendayUI",
+    "source": "stilo",
+    "componentsDir": "./src/components",
+    "componentSetsDir": "./src/component-sets",
+    "workflowsDir": "./src/workflows",
+    "styleTilesDir": "./src/style-tiles",
+    "viewsDir": "./src/views",
+    "tokensFile": "./src/theme/tokens.ts"
+  },
+  "figma": {
+    "fileKey": ""
+  },
+  "pages": {
+    "foundations": "🧱 Foundations",
+    "passive": "⚙️ Passive Components",
+    "componentSets": "🧩 Component Sets",
+    "workflows": "⚡ Workflows",
+    "styleTiles": "🪟 Style Tiles",
+    "views": "📐 Views"
+  }
+}
